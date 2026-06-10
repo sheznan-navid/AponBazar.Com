@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="আপন বাজার (Apan Bazar) - সরাসরি গ্রামীণ বাগান ও বিশ্বস্ত উৎস থেকে সংগৃহীত রাজশাহীর মিষ্টি আম, সুন্দরবনের খাঁটি মধু, শতভাগ বিশুদ্ধ গুঁড়ো মশলা এবং দানাদার গাওয়া ঘি এর নির্ভরযোগ্য ই-স্টোর।">
+  <title>আপন বাজার | আম, খাঁটি মধু, মশলা ও দানাদার ঘি এর প্রিমিয়াম ই-স্টোর</title>
+  
+  <!-- Custom CSS Link -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome / Icons Mockup -->
+  <!-- Note: We are using custom embedded SVGs inside headers and cards for speed, style consistency, and to avoid external dependency issues. -->
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION BAR
+       ========================================== -->
+  <nav class="header-nav" id="header-nav">
+    <div class="container nav-container">
+      <!-- Logo -->
+      <a href="#home" class="logo">
+        <img src="assets/logo.png" alt="আপন বাজার" class="logo-img">
+      </a>
+      
+      <!-- Nav Links -->
+      <div class="nav-links" id="nav-links">
+        <a href="#home">হোম</a>
+        <a href="#categories">ক্যাটাগরি</a>
+        <a href="#shop">শপ</a>
+        <a href="#about">আমাদের কথা</a>
+        <a href="#reviews">রিভিউ</a>
+      </div>
+      
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <!-- Live Search -->
+        <div class="search-wrapper">
+          <input type="text" class="search-input" placeholder="খাঁটি মধু, ঘি খুঁজুন...">
+          <svg viewBox="0 0 24 24">
+            <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+          </svg>
+        </div>
+        
+        <!-- Cart Button -->
+        <button class="cart-btn" id="cart-btn" title="কার্ট দেখুন">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-8.9-5.12l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4h-.01l-1.1 2-2.76 5H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/>
+          </svg>
+          <span class="cart-badge" id="cart-badge" style="display: none;">0</span>
+        </button>
+        
+        <!-- Mobile Menu Toggle -->
+        <button class="menu-toggle" id="menu-toggle">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       HERO BANNER
+       ========================================== -->
+  <header class="hero-section" id="home">
+    <div class="container hero-grid">
+      <!-- Hero Content -->
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span></span> ১০০% প্রাকৃতিক ও কেমিক্যাল-মুক্ত প্রিমিয়াম পণ্য
+        </div>
+        <h2>প্রকৃতির খাঁটি ছোঁয়া<br>পৌঁছে যাবে আপনার <span>আপন ঘরে</span></h2>
+        <p>সরাসরি রাজশাহীর বাগান থেকে সংগৃহীত ফরমালিন-মুক্ত মিষ্টি আম, সুন্দরবনের প্রাকৃতিক ফুলের মধু, পাবনার দানাদার গরুর ঘি এবং শতভাগ বিশুদ্ধ গুড়া মশলা। কোনো ভেজাল বা কেমিক্যাল ছাড়াই বিশুদ্ধতার নিশ্চয়তা।</p>
+        <div class="hero-buttons">
+          <a href="#shop" class="btn btn-primary">শপ করুন</a>
+          <a href="#about" class="btn btn-outline">আমাদের গল্প</a>
+        </div>
+      </div>
+      
+      <!-- Hero Image (Generated Premium Asset) -->
+      <div class="hero-image-wrapper">
+        <div class="hero-image-container">
+          <img class="hero-image" src="assets/hero.png" alt="আপন বাজার অর্গানিক ফুড সম্ভার">
+        </div>
+        
+        <!-- Floating Stat Box -->
+        <div class="hero-badge">
+          <div class="hero-badge-icon">✓</div>
+          <div class="hero-badge-text">
+            <h4>১২,০০০+</h4>
+            <p>সন্তুষ্ট ও বিশ্বস্ত গ্রাহক</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       FEATURES / VALUE PROPOSITION
+       ========================================== -->
+  <section class="features-section">
+    <div class="container features-grid">
+      <!-- Feature 1 -->
+      <div class="feature-card">
+        <div class="feature-icon">🚚</div>
+        <div class="feature-info">
+          <h3>দ্রুত হোম ডেলিভারি</h3>
+          <p>১৫০০ টাকা+ অর্ডারে ফ্রি ডেলিভারি (সমগ্র বাংলাদেশ)</p>
+        </div>
+      </div>
+      <!-- Feature 2 -->
+      <div class="feature-card">
+        <div class="feature-icon">🌱</div>
+        <div class="feature-info">
+          <h3>১০০% অর্গানিক নিশ্চয়তা</h3>
+          <p>সরাসরি চাষীদের থেকে সংগৃহীত ভেজালমুক্ত প্রাকৃতিক পণ্য</p>
+        </div>
+      </div>
+      <!-- Feature 3 -->
+      <div class="feature-card">
+        <div class="feature-icon">💳</div>
+        <div class="feature-info">
+          <h3>নিরাপদ পেমেন্ট</h3>
+          <p>বিকাশ, রকেট, নগদ বা ক্যাশ অন ডেলিভারি সুবিধা</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PRODUCT CATEGORIES Grid (Interactive Links)
+       ========================================== -->
+  <section class="section-padding" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <h2>সেরা ক্যাটাগরি সমূহ</h2>
+        <p>আপনার সুস্বাস্থ্য নিশ্চিত করতে আমাদের খাঁটি পণ্যসম্ভার</p>
+      </div>
+      
+      <div class="categories-grid">
+        <!-- Category 1 -->
+        <a href="dryfruits.html" class="category-card" data-category="dryfruits">
+          <div class="category-icon-container">🍇</div>
+          <h3>🍇 ড্রাই ফ্রুটস</h3>
+          <p>Dates, Cashew & Almonds</p>
+        </a>
+        <!-- Category 2 -->
+        <a href="honey.html" class="category-card" data-category="honey">
+          <div class="category-icon-container">🍯</div>
+          <h3>🍯 খাঁটি মধু</h3>
+          <p>Sundarban & Black Seed Honey</p>
+        </a>
+        <!-- Category 3 -->
+        <a href="organic.html" class="category-card" data-category="organic">
+          <div class="category-icon-container">🌱</div>
+          <h3>🌱 অর্গানিক ফুড</h3>
+          <p>Cow Ghee, Mustard Oil & Seeds</p>
+        </a>
+        <!-- Category 4 -->
+        <a href="global.html" class="category-card" data-category="global">
+          <div class="category-icon-container">🌍</div>
+          <h3>🌍 গ্লোবাল কালেকশন</h3>
+          <p>Milk, Cheese & Olive Oil</p>
+        </a>
+        <!-- Category 5 -->
+        <a href="baby.html" class="category-card" data-category="baby">
+          <div class="category-icon-container">👶</div>
+          <h3>👶 বেবী সাপ্লিমেন্ট</h3>
+          <p>Nan Pro, Aptamil & Cerelac</p>
+        </a>
+        <!-- Category 6 -->
+        <a href="masala.html" class="category-card" data-category="masala">
+          <div class="category-icon-container">🌶️</div>
+          <h3>🌶️ মাসালা স্পাইস</h3>
+          <p>Mezban Masala & Spices</p>
+        </a>
+        <!-- Category 7 -->
+        <a href="shutki.html" class="category-card" data-category="shutki">
+          <div class="category-icon-container">🐟</div>
+          <h3>🐟 শুটকি সম্ভার</h3>
+          <p>Balachao & Dried Fishes</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       OUR BEST SELLERS SECTION (Auto-scrolling Carousel)
+       ========================================== -->
+  <section class="section-padding bestsellers-section" id="bestsellers" style="background-color: var(--white); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="bestsellers-header">
+        <h2 class="bs-section-title">OUR BEST SELLERS</h2>
+        <div class="carousel-nav-arrows">
+          <button class="nav-arrow-btn prev-arrow" id="bs-prev" title="পূর্ববর্তী">‹</button>
+          <button class="nav-arrow-btn next-arrow" id="bs-next" title="পরবর্তী">›</button>
+        </div>
+      </div>
+      
+      <div class="bestsellers-carousel-wrapper">
+        <div class="bestsellers-carousel-track" id="bestsellers-track">
+          <!-- Slide 1 -->
+          <div class="bs-card" data-id="9">
+            <div class="bs-img-wrapper">
+              <span class="bs-discount-badge">25% OFF</span>
+              <img class="bs-img" src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&q=80&w=400" alt="লিচু ফুলের মধু | Lychee Honey" onclick="openQuickView(9)">
+              <div class="bs-card-actions">
+                <button class="bs-action-btn" title="দ্রুত দেখুন" onclick="openQuickView(9)">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
+                  </svg>
+                </button>
+                <div class="bs-divider"></div>
+                <button class="bs-action-btn" title="কার্টে যোগ করুন" onclick="addToCart(9)">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-8.9-5.12l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4h-.01l-1.1 2-2.76 5H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="bs-info">
+              <h3 class="bs-title" onclick="openQuickView(9)">লিচু ফুলের মধু | Lychee Honey</h3>
+              <div class="bs-price-row">
+                <span class="bs-current-price">৳১,০৫০</span>
+                <span class="bs-old-price">৳১,4০০</span>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="bs-card" data-id="10">
+            <div class="bs-img-wrapper">
+              <span class="bs-discount-badge">19% OFF</span>
+              <img class="bs-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&q=80&w=400" alt="সরিষা মধু | Mustard Honey" onclick="openQuickView(10)">
+              <div class="bs-card-actions">
+                <button class="bs-action-btn" title="দ্রুত দেখুন" onclick="openQuickView(10)">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
+                  </svg>
+                </button>
+                <div class="bs-divider"></div>
+                <button class="bs-action-btn" title="কার্টে যোগ করুন" onclick="addToCart(10)">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-8.9-5.12l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4h-.01l-1.1 2-2.76 5H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="bs-info">
+              <h3 class="bs-title" onclick="openQuickView(10)">সরিষা মধু | Mustard Honey</h3>
+              <div class="bs-price-row">
+                <span class="bs-current-price">৳১,০৫০</span>
+                <span class="bs-old-price">৳১,৩০০</span>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="bs-card" data-id="11">
+            <div class="bs-img-wrapper">
+              <span class="bs-discount-badge">21% OFF</span>
+              <img class="bs-img" src="https://images.unsplash.com/photo-1621996346565-e3dba697d9a8?auto=format&fit=crop&q=80&w=400" alt="শিলাজিৎ মধু | Shilajit Honey" onclick="openQuickView(11)">
+              <div class="bs-card-actions">
+                <button class="bs-action-btn" title="দ্রুত দেখুন" onclick="openQuickView(11)">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
+                  </svg>
+                </button>
+                <div class="bs-divider"></div>
+                <button class="bs-action-btn" title="কার্টে যোগ করুন" onclick="addToCart(11)">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-8.9-5.12l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4h-.01l-1.1 2-2.76 5H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="bs-info">
+              <h3 class="bs-title" onclick="openQuickView(11)">শিলাজিৎ মধু | Shilajit Honey</h3>
+              <div class="bs-price-row">
+                <span class="bs-current-price">৳৮৫০</span>
+                <span class="bs-old-price">৳১,০৮০</span>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 4 -->
+          <div class="bs-card" data-id="12">
+            <div class="bs-img-wrapper">
+              <span class="bs-discount-badge">26% OFF</span>
+              <img class="bs-img" src="https://images.unsplash.com/photo-1596547609652-9cf5d8d76921?auto=format&fit=crop&q=80&w=400" alt="মধুময় বাদাম | Honey Nut" onclick="openQuickView(12)">
+              <div class="bs-card-actions">
+                <button class="bs-action-btn" title="দ্রুত দেখুন" onclick="openQuickView(12)">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
+                  </svg>
+                </button>
+                <div class="bs-divider"></div>
+                <button class="bs-action-btn" title="কার্টে যোগ করুন" onclick="addToCart(12)">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-8.9-5.12l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4h-.01l-1.1 2-2.76 5H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="bs-info">
+              <h3 class="bs-title" onclick="openQuickView(12)">মধুময় বাদাম | Honey Nut</h3>
+              <div class="bs-price-row">
+                <span class="bs-current-price">৳১,২৫০</span>
+                <span class="bs-old-price">৳১,৭০০</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SHOPPING & PRODUCTS CATALOG (State Controlled)
+       ========================================== -->
+  <section class="section-padding" id="shop" style="background-color: var(--white);">
+    <div class="container">
+      <div class="section-header">
+        <h2>আমাদের পণ্যসমূহ</h2>
+        <p>সেরা দামে শতভাগ বিশুদ্ধ প্রাকৃতিক পণ্য বেছে নিন</p>
+      </div>
+      
+      <!-- Filter Tabs Container -->
+      <div class="shop-filters" id="filter-container">
+        <button class="filter-btn active" data-category="all">সব প্রোডাক্ট</button>
+        <button class="filter-btn" data-category="dryfruits">🍇 ড্রাই ফ্রুটস</button>
+        <button class="filter-btn" data-category="honey">🍯 খাঁটি মধু</button>
+        <button class="filter-btn" data-category="organic">🌱 অর্গানিক</button>
+        <button class="filter-btn" data-category="global">🌍 গ্লোবাল কালেকশন</button>
+        <button class="filter-btn" data-category="baby">👶 বেবী সাপ্লিমেন্ট</button>
+        <button class="filter-btn" data-category="masala">🌶️ মাসালা</button>
+        <button class="filter-btn" data-category="shutki">🐟 শুটকি</button>
+      </div>
+      
+      <!-- Products Dynamic Grid -->
+      <div class="products-grid" id="products-grid">
+        <!-- Rendered Dynamically in JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ABOUT & STORYTELLING SECTION
+       ========================================== -->
+  <section class="section-padding" id="about">
+    <div class="container about-grid">
+      <!-- Left Images Collages -->
+      <div class="about-image-wrapper">
+        <div class="about-image-grid">
+          <div class="about-img-card">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=400" alt="Local Farms">
+          </div>
+          <div class="about-img-card tall">
+            <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&q=80&w=400" alt="Honey Extraction">
+          </div>
+        </div>
+        <!-- Center Experience Circle badge -->
+        <div class="about-experience-badge">
+          <h4>১০০%</h4>
+          <p>প্রাকৃতিক বিশুদ্ধতা</p>
+        </div>
+      </div>
+      
+      <!-- Right Story Content -->
+      <div class="about-content">
+        <h2>কেন আপন বাজার অনন্য?</h2>
+        <p>বাজারে শত ভেজালের ভিড়ে আপন বাজারের সৃষ্টি বিশুদ্ধতার প্রতিশ্রুতি নিয়ে। আমরা বিশ্বাস করি, আপনার সুস্বাস্থ্যই আমাদের আসল সাফল্য। প্রতিটি পণ্য সংগ্রহে আমরা সরাসরি মাঠপর্যায় এবং প্রান্তিক মৌয়াল বা চাষীদের সাথে কাজ করি, যার ফলে নিশ্চিত হয় শতভাগ বিশুদ্ধতা ও পুষ্টিমান।</p>
+        
+        <div class="about-bullets">
+          <div class="about-bullet-item">
+            <div class="about-bullet-icon">✓</div>
+            <div class="about-bullet-text">
+              <h4>সরাসরি মাঠ পর্যায় থেকে সংগ্রহ</h4>
+              <p>কোনো মধ্যস্বত্বভোগী বা রিফাইন ফ্যাক্টরি ছাড়া আদি উপায়ে প্রাকৃতিক পণ্য সংগ্রহ।</p>
+            </div>
+          </div>
+          <div class="about-bullet-item">
+            <div class="about-bullet-icon">✓</div>
+            <div class="about-bullet-text">
+              <h4>শতভাগ প্রাকৃতিক ও প্রিজারভেটিভ মুক্ত</h4>
+              <p>আমাদের মধু, ঘি কিংবা তেলে কোনো প্রকার রং, রাসায়নিক পদার্থ বা কৃত্রিম ফ্লেভার যোগ করা হয় না।</p>
+            </div>
+          </div>
+          <div class="about-bullet-item">
+            <div class="about-bullet-icon">✓</div>
+            <div class="about-bullet-text">
+              <h4>ল্যাব সার্টিফাইড কোয়ালিটি</h4>
+              <p>গুণগত মান অক্ষুণ্ণ রাখতে আমাদের প্রতিটি ব্যাচ কঠোর মান নিয়ন্ত্রণ এবং পরীক্ষার মধ্য দিয়ে যায়।</p>
+            </div>
+          </div>
+        </div>
+        
+        <a href="#shop" class="btn btn-primary">বিশুদ্ধ পণ্য বেছে নিন</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CUSTOMER TESTIMONIALS (Autoslide)
+       ========================================== -->
+  <section class="section-padding" id="reviews" class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>গ্রাহকদের মূল্যবান মতামত</h2>
+        <p>১২,০০০+ সন্তুষ্ট ক্রেতার ভালোবাসাই আমাদের এগিয়ে যাওয়ার অনুপ্রেরণা</p>
+      </div>
+      
+      <div class="testimonials-container">
+        <div class="testimonial-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide active">
+            <div class="testimonial-rating">★ ★ ★ ★ ★</div>
+            <p class="testimonial-quote">"সুন্দরবনের মধুটা অসাধারণ! এর আগে অনেক নামী ব্র্যান্ডের মধু খেয়েছি, কিন্তু আপন বাজারের এই মধুর মতো প্রাকৃতিক সুগন্ধ ও স্বাদ কোথাও পাইনি। বাচ্চার ঠান্ডা লাগা দূর করতে এটি প্রতিদিন সকালে দিচ্ছি। ধন্যবাদ আপনাদের খাঁটি পণ্যের ধারা বজায় রাখার জন্য।"</p>
+            <div class="testimonial-profile">
+              <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100" alt="হাসান জামিল">
+              <div class="testimonial-meta">
+                <h4>হাসান জামিল</h4>
+                <p>মিরপুর, ঢাকা</p>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-rating">★ ★ ★ ★ ★</div>
+            <p class="testimonial-quote">"দানাদার ঘি ও কাঠের ঘানি ভাঙা সরিষার তেল নিয়েছিলাম। রান্নার সময় ঘির যে একটা দানাদার চমৎকার সুঘ্রাণ পুরো বাড়িতে ছড়িয়ে পড়ল, তাতেই বুঝে গেছি এটা শতভাগ খাঁটি। তেলটার ঝাঁঝও ঠিক আসল সরিষার মতোই। খুব দ্রুত ২ দিনে ডেলিভারি পেয়েছি!"</p>
+            <div class="testimonial-profile">
+              <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=100" alt="সাদিয়া আফরিন">
+              <div class="testimonial-meta">
+                <h4>সাদিয়া আফরিন</h4>
+                <p>খুলনা সদর</p>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-rating">★ ★ ★ ★ ★</div>
+            <p class="testimonial-quote">"ওজন কমানোর জন্য চিয়া সিড আর মরিঙ্গা পাউডার ব্যবহার করছি ২ সপ্তাহ ধরে। প্রোডাক্টের প্যাকিং ছিল দুর্দান্ত এবং কোয়ালিটি সত্যিই চমৎকার। সুপারফুড হিসেবে এগুলো আমার প্রতিদিনের ডায়েটের এখন অপরিহার্য অংশ। আপন বাজারের সার্ভিস এক কথায় সেরা!"</p>
+            <div class="testimonial-profile">
+              <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=100" alt="ফারহান কবির">
+              <div class="testimonial-meta">
+                <h4>ফারহান কবির</h4>
+                <p>চট্টগ্রাম</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Navigation Dots -->
+        <div class="carousel-dots">
+          <button class="carousel-dot active"></button>
+          <button class="carousel-dot"></button>
+          <button class="carousel-dot"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER COMPONENT
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="আপন বাজার" class="footer-logo-img">
+          <p>আপনার বিশ্বস্ত খাদ্য পার্টনার। ভেজালমুক্ত ও ১০০% প্রাকৃতিক অর্গানিক খাদ্যপণ্য সরাসরি আপনার দুয়ারে পৌঁছে দেওয়াই আমাদের লক্ষ্য।</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" title="Facebook">f</a>
+            <a href="#" class="social-btn" title="Instagram">i</a>
+            <a href="#" class="social-btn" title="YouTube">y</a>
+          </div>
+        </div>
+        
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h4>প্রয়োজনীয় লিঙ্ক</h4>
+          <ul>
+            <li><a href="#home">হোম</a></li>
+            <li><a href="#categories">ক্যাটাগরি সমূহ</a></li>
+            <li><a href="#shop">আমাদের শপ</a></li>
+            <li><a href="#about">আমাদের সম্পর্কে</a></li>
+            <li><a href="#reviews">গ্রাহকদের মতামত</a></li>
+          </ul>
+        </div>
+        
+        <!-- Policies -->
+        <div class="footer-links">
+          <h4>কাস্টমার পলিসি</h4>
+          <ul>
+            <li><a href="#">রিফান্ড ও রিটার্ন পলিসি</a></li>
+            <li><a href="#">ডেলিভারি টার্মস ও কন্ডিশনস</a></li>
+            <li><a href="#">প্রাইভেসি পলিসি</a></li>
+            <li><a href="#">হেল্প এবং সাপোর্ট সেন্টার</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contact details -->
+        <div class="footer-contact">
+          <h4>যোগাযোগ করুন</h4>
+          <ul>
+            <li>
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span>আগ্রাবাদ, চট্টগ্রাম, বাংলাদেশ</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <span>যোগাযোগ: ০১৮১৬৫০০৫৯০ (২৪/৭ খোলা)</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <span>ইমেইল: info@aponbazarr.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p class="footer-copy">© ২০২৬ আপন বাজার ডটকম (www.aponbazarr.com)। সর্বস্বত্ব সংরক্ষিত।</p>
+        <div class="payment-gateways">
+          <span style="font-size: 0.8rem; margin-right: 5px;">নিরাপদ পেমেন্ট পার্টনারস:</span>
+          <div class="payment-badge" title="bKash"><img src="https://upload.wikimedia.org/wikipedia/commons/8/88/Bkash_logo.svg" alt="bKash"></div>
+          <div class="payment-badge" title="Nagad"><img src="https://wordpress.org/openverse/image/efdf586d-f421-4f3b-85be-58721c002bd4" alt="Nagad" style="filter: brightness(0) saturate(100%) invert(31%) sepia(91%) saturate(1915%) hue-rotate(345deg) brightness(85%) contrast(100%);"></div>
+          <div class="payment-badge" title="Cash on Delivery"><span style="color:var(--primary-dark); font-weight:700; font-size:0.75rem;">COD</span></div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       SLIDING CART DRAWER (RIGHT PANEL)
+       ========================================== -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h2>
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-8.9-5.12l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4h-.01l-1.1 2-2.76 5H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+        শপিং কার্ট
+      </h2>
+      <button class="close-btn" id="cart-close" title="বন্ধ করুন">×</button>
+    </div>
+    
+    <!-- Cart Scroll Content -->
+    <div class="cart-body" id="cart-body">
+      <!-- Injected Dynamically in JS -->
+    </div>
+    
+    <!-- Cart Summary Footer -->
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span>সাবটোটাল (Subtotal):</span>
+        <strong id="cart-subtotal">৳0</strong>
+      </div>
+      <div class="cart-summary-row total">
+        <span>সর্বমোট (Total):</span>
+        <strong id="cart-total">৳0</strong>
+      </div>
+      <button class="btn btn-primary checkout-btn" id="checkout-btn" disabled>অর্ডার করুন (Checkout)</button>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       PRODUCT DETAIL QUICKVIEW MODAL
+       ========================================== -->
+  <div class="modal" id="quickview-modal">
+    <div class="modal-content">
+      <button class="modal-close" id="qv-close">×</button>
+      <div class="qv-grid">
+        <!-- Left Product Image -->
+        <div class="qv-img-container">
+          <img class="qv-img" id="qv-img" src="" alt="Product Detail">
+        </div>
+        
+        <!-- Right Product Info -->
+        <div class="qv-info">
+          <h2 class="qv-title" id="qv-title">প্রোডাক্টের নাম</h2>
+          <div class="qv-price" id="qv-price">
+            ৳0 <span class="qv-price-old" id="qv-price-old">৳0</span>
+          </div>
+          <p class="qv-desc" id="qv-desc">এখানে প্রোডাক্টের গুণাগুণ ও উপকারিতা বিস্তারিত দেখানো হবে।</p>
+          
+          <!-- Metadata specs -->
+          <div class="qv-meta">
+            <div class="qv-meta-row">
+              <span class="qv-meta-label">উৎস (Origin):</span>
+              <span id="qv-origin">বাংলাদেশ</span>
+            </div>
+            <div class="qv-meta-row">
+              <span class="qv-meta-label">ওজন/পরিমাণ (Net Weight):</span>
+              <span id="qv-weight">৫০০ গ্রাম</span>
+            </div>
+            <div class="qv-meta-row">
+              <span class="qv-meta-label">টাইপ (Type):</span>
+              <span id="qv-type">অর্গানিক</span>
+            </div>
+            <div class="qv-meta-row">
+              <span class="qv-meta-label">সংরক্ষণকাল (Shelf Life):</span>
+              <span id="qv-shelf">১ বছর</span>
+            </div>
+          </div>
+          
+          <!-- Actions qty / add to cart -->
+          <div class="qv-actions">
+            <div class="qv-qty">
+              <button class="qty-btn" id="qv-qty-minus">-</button>
+              <span class="qty-val" id="qv-qty-val">1</span>
+              <button class="qty-btn" id="qv-qty-plus">+</button>
+            </div>
+            <button class="btn btn-primary" id="qv-add-btn" style="flex-grow:1;">কার্টে যোগ করুন</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       CHECKOUT & ORDER PLACEMENT MODAL
+       ========================================== -->
+  <div class="modal" id="checkout-modal">
+    <div class="modal-content checkout-modal-content">
+      <button class="modal-close" id="checkout-close">×</button>
+      
+      <div class="checkout-grid">
+        <!-- Left: Order Form -->
+        <div class="checkout-form-container">
+          <h3>ডেলিভারি তথ্য</h3>
+          <form class="checkout-form" id="checkout-form">
+            <!-- Full Name -->
+            <div class="form-group">
+              <label for="checkout-name">আপনার সম্পূর্ণ নাম *</label>
+              <input type="text" id="checkout-name" placeholder="যেমন: হাসান আলী" required>
+            </div>
+            
+            <!-- Mobile Phone -->
+            <div class="form-group">
+              <label for="checkout-phone">মোবাইল নম্বর *</label>
+              <input type="tel" id="checkout-phone" placeholder="যেমন: 01XXXXXXXXX" required pattern="[0-9]{11}">
+            </div>
+            
+            <!-- Address details -->
+            <div class="form-group">
+              <label for="checkout-address">সম্পূর্ণ ডেলিভারি ঠিকানা *</label>
+              <textarea id="checkout-address" rows="3" placeholder="যেমন: বাসা নং- ৪, রোড নং- ২, ব্লক- এ, মিরপুর- ১০, ঢাকা" required></textarea>
+            </div>
+            
+            <!-- Delivery Location select -->
+            <div class="form-group">
+              <label for="checkout-location">ডেলিভারি এরিয়া *</label>
+              <select id="checkout-location" required>
+                <option value="inside" selected>ঢাকার ভিতরে (ডেলিভারি চার্জ ৳৬০)</option>
+                <option value="outside">ঢাকার বাইরে (ডেলিভারি চার্জ ৳১২০)</option>
+              </select>
+            </div>
+            
+            <!-- Payment Methods Selectors -->
+            <div style="margin-top: 15px;">
+              <label style="font-size:0.85rem; font-weight:700; color:var(--primary-dark);">পেমেন্ট পদ্ধতি নির্বাচন করুন *</label>
+              <div class="payment-selector">
+                <!-- Cash On Delivery (Default) -->
+                <div class="payment-option active" data-method="cod">
+                  <div style="font-size: 1.5rem;">🚚</div>
+                  <h4>ক্যাশ অন ডেলিভারি</h4>
+                  <small style="font-size:0.7rem; color:var(--light-text); text-align:center;">পণ্য বুঝে পেয়ে মূল্য পরিশোধ করুন</small>
+                </div>
+                <!-- bKash Send Money -->
+                <div class="payment-option" data-method="bkash">
+                  <img class="payment-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/88/Bkash_logo.svg" alt="bKash">
+                  <h4>বিকাশ সেন্ড মানি</h4>
+                  <small style="font-size:0.7rem; color:var(--light-text); text-align:center;">০১৮১৬৫০০৫৯০-এ সেন্ড মানি করুন</small>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Dynamic fields depending on payment method selection -->
+            <div id="dynamic-payment-fields"></div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 20px; padding: 14px;">অর্ডার নিশ্চিত করুন</button>
+          </form>
+        </div>
+        
+        <!-- Right: Summary Sidebar -->
+        <div class="checkout-summary">
+          <h3>অর্ডার সামারি</h3>
+          <div class="checkout-products-list" id="checkout-products-list">
+            <!-- Renders in JS -->
+          </div>
+          
+          <div class="checkout-summary-item">
+            <span>পণ্যগুলোর মোট মূল্য:</span>
+            <strong id="checkout-subtotal">৳0</strong>
+          </div>
+          <div class="checkout-summary-item">
+            <span>ডেলিভারি চার্জ:</span>
+            <strong id="checkout-delivery">৳৬০</strong>
+          </div>
+          <div class="checkout-summary-item total">
+            <span>সর্বমোট পরিশোধের পরিমাণ:</span>
+            <strong id="checkout-total">৳0</strong>
+          </div>
+          
+          <!-- Trust Badges -->
+          <div style="margin-top:20px; border-top:1px solid var(--border-color); padding-top:20px; text-align:center; font-size:0.8rem; color:var(--primary-dark);">
+            🔒 আপন বাজার থেকে কেনাকাটা শতভাগ নিরাপদ
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       TOAST ALERTS SYSTEM
+       ========================================== -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- ==========================================
+       FLOATING HOTLINE & WHATSAPP BUTTON
+       ========================================== -->
+  <a href="tel:01816500590" class="floating-hotline" title="কল করুন">
+    <div class="floating-hotline-icon">📞</div>
+    <span>অর্ডার ও যোগাযোগ: ০১৮১৬৫০০৫৯০</span>
+  </a>
+
+  <!-- Main JavaScript App -->
+  <script src="app.js"></script>
+</body>
+</html>
